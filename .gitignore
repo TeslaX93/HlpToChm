@@ -1,0 +1,10 @@
+# Build output — the binary is published as a release asset, not committed
+*.exe
+*.pdb
+build/
+bin/
+obj/
+
+# Converter output and test leftovers
+*.chm
+*.log
